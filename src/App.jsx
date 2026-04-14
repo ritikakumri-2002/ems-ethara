@@ -26,12 +26,14 @@ const App = () => {
     if (email == 'admin@me.com' && password == '123') {
       setUser('admin')
       localStorage.setItem('loggedInUser', JSON.stringify({ role: 'admin' }))
-    } else if (userData) {
-      const employee = userData.find((e) => email == e.email && e.password == password)
+    } else if (userData && userData.length > 0) {
+      const employee = userData.find((e) => email === e.email && password === e.password)
       if (employee) {
         setUser('employee')
         setLoggedInUserData(employee)
-        localStorage.setItem('loggedInUser', JSON.stringify({ role: 'employee',data:employee }))
+        localStorage.setItem('loggedInUser', JSON.stringify({ role: 'employee', data: employee }))
+      } else {
+        alert("Invalid Credentials")
       }
     }
     else {

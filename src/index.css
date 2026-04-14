@@ -6,13 +6,17 @@
   color: #fff;
 }
 body{
-  background-color: #111;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  min-height: 100vh;
 }
 #tasklist::-webkit-scrollbar{
     background-color: transparent;
-    height: 5px;
+    height: 6px;
 }
 #tasklist::-webkit-scrollbar-thumb{
-  background-color: rgb(143, 143, 143);
+  background: linear-gradient(180deg, #6366f1, #8b5cf6);
   border-radius: 50px;
+}
+button {
+  transition: all 0.3s ease;
 }

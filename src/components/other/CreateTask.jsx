@@ -38,7 +38,7 @@ const CreateTask = () => {
     }
 
     return (
-        <div className='p-5 bg-[#1c1c1c] mt-5 rounded'>
+        <div className='p-8 bg-slate-800 mt-5 rounded-2xl shadow-lg'>
             <form onSubmit={(e) => {
                 submitHandler(e)
             }}
@@ -46,51 +46,51 @@ const CreateTask = () => {
             >
                 <div className='w-1/2'>
                     <div>
-                        <h3 className='text-sm text-gray-300 mb-0.5'>Task Title</h3>
+                        <h3 className='text-sm text-indigo-300 mb-2 font-semibold'>Task Title</h3>
                         <input
                             value={taskTitle}
                             onChange={(e) => {
                                 setTaskTitle(e.target.value)
                             }}
-                            className='text-sm py-1 px-2 w-4/5 rounded outline-none bg-transparent border-[1px] border-gray-400 mb-4' type="text" placeholder='Make a UI design'
+                            className='text-sm py-2 px-4 w-4/5 rounded-lg outline-none bg-slate-700 border-2 border-indigo-500 focus:border-purple-400 mb-4 transition-colors' type="text" placeholder='Make a UI design'
                         />
                     </div>
                     <div>
-                        <h3 className='text-sm text-gray-300 mb-0.5'>Date</h3>
+                        <h3 className='text-sm text-indigo-300 mb-2 font-semibold'>Date</h3>
                         <input
                             value={taskDate}
                             onChange={(e) => {
                                 setTaskDate(e.target.value)
                             }}
-                            className='text-sm py-1 px-2 w-4/5 rounded outline-none bg-transparent border-[1px] border-gray-400 mb-4' type="date" />
+                            className='text-sm py-2 px-4 w-4/5 rounded-lg outline-none bg-slate-700 border-2 border-indigo-500 focus:border-purple-400 mb-4 transition-colors' type="date" />
                     </div>
                     <div>
-                        <h3 className='text-sm text-gray-300 mb-0.5'>Asign to</h3>
+                        <h3 className='text-sm text-indigo-300 mb-2 font-semibold'>Asign to</h3>
                         <input
                             value={asignTo}
                             onChange={(e) => {
                                 setAsignTo(e.target.value)
                             }}
-                            className='text-sm py-1 px-2 w-4/5 rounded outline-none bg-transparent border-[1px] border-gray-400 mb-4' type="text" placeholder='employee name' />
+                            className='text-sm py-2 px-4 w-4/5 rounded-lg outline-none bg-slate-700 border-2 border-indigo-500 focus:border-purple-400 mb-4 transition-colors' type="text" placeholder='employee name' />
                     </div>
                     <div>
-                        <h3 className='text-sm text-gray-300 mb-0.5'>Category</h3>
+                        <h3 className='text-sm text-indigo-300 mb-2 font-semibold'>Category</h3>
                         <input
                             value={category}
                             onChange={(e) => {
                                 setCategory(e.target.value)
                             }}
-                            className='text-sm py-1 px-2 w-4/5 rounded outline-none bg-transparent border-[1px] border-gray-400 mb-4' type="text" placeholder='design, dev, etc' />
+                            className='text-sm py-2 px-4 w-4/5 rounded-lg outline-none bg-slate-700 border-2 border-indigo-500 focus:border-purple-400 mb-4 transition-colors' type="text" placeholder='design, dev, etc' />
                     </div>
                 </div>
 
                 <div className='w-2/5 flex flex-col items-start'>
-                    <h3 className='text-sm text-gray-300 mb-0.5'>Description</h3>
+                    <h3 className='text-sm text-indigo-300 mb-2 font-semibold'>Description</h3>
                     <textarea value={taskDescription}
                         onChange={(e) => {
                             setTaskDescription(e.target.value)
-                        }} className='w-full h-44 text-sm py-2 px-4 rounded outline-none bg-transparent border-[1px] border-gray-400' name="" id=""></textarea>
-                    <button className='bg-emerald-500 py-3 hover:bg-emerald-600 px-5 rounded text-sm mt-4 w-full'>Create Task</button>
+                        }} className='w-full h-44 text-sm py-3 px-4 rounded-lg outline-none bg-slate-700 border-2 border-indigo-500 focus:border-purple-400 transition-colors' name="" id=""></textarea>
+                    <button className='bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 py-3 px-5 rounded-lg text-sm mt-4 w-full font-semibold shadow-lg hover:shadow-xl transition-all'>Create Task</button>
                 </div>
 
             </form>

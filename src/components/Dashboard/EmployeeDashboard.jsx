@@ -6,7 +6,7 @@ import TaskList from '../TaskList/TaskList'
 const EmployeeDashboard = (props) => {
 
   return (
-    <div className='p-10 bg-[#1C1C1C] h-screen'>
+    <div className='p-10 bg-gradient-to-br from-slate-900 to-slate-800 h-screen'>
         
         <Header changeUser={props.changeUser} data={props.data}/>
         <TaskListNumbers data={props.data} />
